@@ -71,7 +71,7 @@ export default function SignupScreen() {
         }
 
         Alert.alert("Account created", "Welcome to Voluntia!", [
-            //   { text: "Continue", onPress: () => router.replace("/home") },
+            { text: "Continue", onPress: () => router.replace("/home") },
         ]);
     };
 
@@ -207,28 +207,28 @@ const styles = StyleSheet.create({
     },
 
     backText: {
-        fontSize: 30, 
-        lineHeight: 32, 
+        fontSize: 30,
+        lineHeight: 32,
         color: colors.ink
     },
 
-    title: { 
-        fontSize: 32, 
-        fontWeight: "800", 
-        color: colors.ink 
+    title: {
+        fontSize: 32,
+        fontWeight: "800",
+        color: colors.ink
     },
-    subtitle: { 
-        fontSize: 16, 
-        lineHeight: 23, 
-        color: colors.muted, 
-        marginTop: 8, 
-        marginBottom: 24 
+    subtitle: {
+        fontSize: 16,
+        lineHeight: 23,
+        color: colors.muted,
+        marginTop: 8,
+        marginBottom: 24
     },
 
-    roleRow: { 
-        flexDirection: "row", 
-        gap: 10, 
-        marginBottom: 24 
+    roleRow: {
+        flexDirection: "row",
+        gap: 10,
+        marginBottom: 24
     },
 
     roleButton: {
@@ -241,28 +241,28 @@ const styles = StyleSheet.create({
         paddingHorizontal: 8,
     },
 
-    roleButtonActive: { 
-        backgroundColor: colors.tealDark 
+    roleButtonActive: {
+        backgroundColor: colors.tealDark
     },
 
-    roleText: { 
-        fontSize: 14, 
-        fontWeight: "700", 
-        color: colors.ink, 
-        textAlign: "center" 
+    roleText: {
+        fontSize: 14,
+        fontWeight: "700",
+        color: colors.ink,
+        textAlign: "center"
     },
 
-    roleTextActive: { 
-        color: "#FFFFFF" 
+    roleTextActive: {
+        color: "#FFFFFF"
     },
 
-    label: { 
-        fontSize: 14, 
-        fontWeight: "700", 
-        color: colors.ink, 
-        marginBottom: 8 
+    label: {
+        fontSize: 14,
+        fontWeight: "700",
+        color: colors.ink,
+        marginBottom: 8
     },
-    
+
     input: {
         height: 56,
         borderRadius: 999,
@@ -291,17 +291,17 @@ const styles = StyleSheet.create({
         marginBottom: 18,
     },
 
-    uploadIcon: { 
-        fontSize: 30, 
-        color: colors.tealDark, 
-        marginBottom: 8 
+    uploadIcon: {
+        fontSize: 30,
+        color: colors.tealDark,
+        marginBottom: 8
     },
 
-    uploadText: { 
-        fontSize: 15, 
-        fontWeight: "700", 
-        color: colors.ink, 
-        textAlign: "center" 
+    uploadText: {
+        fontSize: 15,
+        fontWeight: "700",
+        color: colors.ink,
+        textAlign: "center"
     },
 
     button: {
@@ -313,25 +313,25 @@ const styles = StyleSheet.create({
         marginTop: 6,
     },
 
-    buttonText: { 
-        color: "#FFFFFF", 
-        fontSize: 16, 
-        fontWeight: "700" 
+    buttonText: {
+        color: "#FFFFFF",
+        fontSize: 16,
+        fontWeight: "700"
     },
-    footerRow: { 
-        flexDirection: "row", 
-        justifyContent: "center", 
-        marginTop: 18 
-    },
-
-    footerText: { 
-        fontSize: 14, 
-        color: colors.muted 
+    footerRow: {
+        flexDirection: "row",
+        justifyContent: "center",
+        marginTop: 18
     },
 
-    footerLink: { 
-        fontSize: 14, 
-        fontWeight: "800", 
-        color: colors.tealDark 
+    footerText: {
+        fontSize: 14,
+        color: colors.muted
+    },
+
+    footerLink: {
+        fontSize: 14,
+        fontWeight: "800",
+        color: colors.tealDark
     },
 });

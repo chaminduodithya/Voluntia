@@ -21,7 +21,7 @@ export default function LoginScreen() {
             Alert.alert("Missing details", "Enter your email or phone and password.");
             return;
         }
-        // router.replace("/home");
+        router.replace("/home");
     };
 
     return (
